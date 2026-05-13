@@ -92,25 +92,25 @@ Scheduled treatments show a higher successful discharge rate compared to emergen
 
 ## 🏥 Cover Page
 
-![Cover Page](images/cover-photo.png)
+![Cover Page](images/cover%20photo.png)
 
 ---
 
 ## 📊 Healthcare Metrics
 
-![Healthcare Metrics](images/hospital-overview.png)
+![Healthcare Metrics](images/hospital%20overview.png)
 
 ---
 
 ## 👨‍⚕️ Patient Insights
 
-![Patient Insights](images/patient-insights.png)
+![Patient Insights](images/patient%20insights.png)
 
 ---
 
 ## 💰 Financial Overview
 
-![Financial Overview](images/financial-overview.png)
+![Financial Overview](images/financial%20overview.png)
 
 ---
 
